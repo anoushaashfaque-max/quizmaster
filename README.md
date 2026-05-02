@@ -34,7 +34,7 @@ A full-featured online quiz application built with MERN stack. Test your knowled
 
 ### Step 1: Clone Repository
 ```bash
-git clone https://github.com/your-username/quizmaster.git
+git clone https://github.com/Anousha-Ahmed/quizmaster.git
 cd quizmaster
 ```
 
